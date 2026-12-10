@@ -40,6 +40,23 @@ A manga and romance book store built with Laravel 11. It has a storefront (home,
 
 Tables: `categories` and `products` (name, author, price, stock, description, image path, and more). Book covers are stored in `storage/app/public/products`.
 
+## Proof of 100+ Uploaded Products & Images
+
+The store contains **102 books**, each with an uploaded cover image. The full data is in `database/bookstore.sql`, and the cover images are in `storage/app/public/products/`.
+
+### 1. Homepage
+![Homepage](docs/screenshots/01-homepage.png)
+
+### 2. Database: `products` table in phpMyAdmin
+Each row has an `image` column that stores the path of the uploaded cover.
+![Products table](docs/screenshots/02-database-products.png)
+
+### 3. Catalog showing all 102 books
+![Catalog](docs/screenshots/03-catalog-102-books.png)
+
+### 4. Admin CRUD: book list (102 books)
+![Admin list](docs/screenshots/04-admin-crud-list.png)
+
 
 <p align="center"><a href="https://laravel.com" target="_blank"><img src="https://raw.githubusercontent.com/laravel/art/master/logo-lockup/5%20SVG/2%20CMYK/1%20Full%20Color/laravel-logolockup-cmyk-red.svg" width="400" alt="Laravel Logo"></a></p>
 
@@ -100,5 +117,3 @@ If you discover a security vulnerability within Laravel, please send an e-mail t
 ## License
 
 The Laravel framework is open-sourced software licensed under the [MIT license](https://opensource.org/licenses/MIT).
-
-![alt text](image.png)
