@@ -1,3 +1,46 @@
+# Storeflip – Laravel 11 Book Store
+
+A manga and romance book store built with Laravel 11. It has a storefront (home, catalog with filters and search, product page, cart) and an admin area with full CRUD and image upload.
+
+## How to run
+
+1. Install dependencies:
+   ```bash
+   composer install
+   ```
+2. Copy the environment file and generate a key:
+   ```bash
+   copy .env.example .env
+   php artisan key:generate
+   ```
+   (On Mac/Linux use `cp` instead of `copy`.)
+3. Start Apache and MySQL in XAMPP. In phpMyAdmin, create an empty database named `bookstore`.
+4. Import `database/bookstore.sql` into the `bookstore` database. This already contains 100+ books.
+5. Link the storage folder so cover images show:
+   ```bash
+   php artisan storage:link
+   ```
+6. Start the server:
+   ```bash
+   php artisan serve
+   ```
+7. Open http://127.0.0.1:8000
+
+## Pages
+
+| URL | Description |
+|---|---|
+| `/` | Homepage |
+| `/books` | Catalog with genre and price filters, search and sorting |
+| `/books/{id}` | Product page |
+| `/cart` | Shopping cart |
+| `/admin/products` | Admin CRUD: add, edit, delete books with cover image upload |
+
+## Database
+
+Tables: `categories` and `products` (name, author, price, stock, description, image path, and more). Book covers are stored in `storage/app/public/products`.
+
+
 <p align="center"><a href="https://laravel.com" target="_blank"><img src="https://raw.githubusercontent.com/laravel/art/master/logo-lockup/5%20SVG/2%20CMYK/1%20Full%20Color/laravel-logolockup-cmyk-red.svg" width="400" alt="Laravel Logo"></a></p>
 
 <p align="center">
