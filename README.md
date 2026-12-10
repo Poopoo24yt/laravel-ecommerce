@@ -57,6 +57,15 @@ Each row has an `image` column that stores the path of the uploaded cover.
 ### 4. Admin CRUD: book list (102 books)
 ![Admin list](docs/screenshots/04-admin-crud-list.png)
 
+### 5. Create: add a book with cover image upload
+![Add book](docs/screenshots/05-admin-add-book.png)
+
+### 6. Update: edit a book (change details or replace the cover)
+![Edit book](docs/screenshots/06-admin-edit-book.png)
+
+### 7. Delete: confirmation before removing a book
+![Delete book](docs/screenshots/07-admin-delete.png)
+
 
 <p align="center"><a href="https://laravel.com" target="_blank"><img src="https://raw.githubusercontent.com/laravel/art/master/logo-lockup/5%20SVG/2%20CMYK/1%20Full%20Color/laravel-logolockup-cmyk-red.svg" width="400" alt="Laravel Logo"></a></p>
 
