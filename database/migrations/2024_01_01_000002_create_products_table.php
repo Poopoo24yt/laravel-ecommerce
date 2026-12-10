@@ -14,15 +14,15 @@ return new class extends Migration
             $table->string('name');
             $table->string('author');
             $table->string('isbn', 20)->nullable();
-            $table->string('format', 30)->default('Paperback');   // Paperback / Hardcover / eBook ...
+            $table->string('format', 30)->default('Paperback');   
             $table->unsignedSmallInteger('pages')->nullable();
             $table->decimal('price', 10, 2);
             $table->unsignedInteger('stock')->default(0);
-            $table->string('badge', 30)->nullable();               // Bestseller / New arrival
-            $table->decimal('rating', 2, 1)->nullable();           // optional, e.g. 4.8
+            $table->string('badge', 30)->nullable();               
+            $table->decimal('rating', 2, 1)->nullable();           
             $table->unsignedInteger('reviews_count')->default(0);
             $table->text('description')->nullable();
-            $table->string('image')->nullable();                   // path inside storage/app/public, e.g. products/abc.jpg
+            $table->string('image')->nullable();                   
             $table->timestamps();
         });
     }

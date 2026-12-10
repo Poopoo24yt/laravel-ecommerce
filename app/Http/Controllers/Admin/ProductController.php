@@ -27,7 +27,7 @@ class ProductController extends Controller
         ];
     }
 
-    /** READ (list) */
+    
     public function index(Request $request)
     {
         $products = Product::with('category')
@@ -39,7 +39,7 @@ class ProductController extends Controller
         return view('admin.products.index', ['products' => $products, 'count' => Product::count()]);
     }
 
-    /** CREATE (form) */
+    
     public function create()
     {
         return view('admin.products.create', [
@@ -48,12 +48,12 @@ class ProductController extends Controller
         ]);
     }
 
-    /** CREATE (save + image upload) */
+    
     public function store(Request $request)
     {
         $data = $request->validate($this->rules(true));
 
-        // stored in storage/app/public/products  ->  public/storage/products
+        
         $data['image'] = $request->file('image')->store('products', 'public');
 
         Product::create($data);
@@ -67,7 +67,7 @@ class ProductController extends Controller
         return redirect()->route('admin.products.index')->with('status', 'Product added successfully.');
     }
 
-    /** UPDATE (form) */
+    
     public function edit(Product $product)
     {
         return view('admin.products.edit', [
@@ -76,7 +76,7 @@ class ProductController extends Controller
         ]);
     }
 
-    /** UPDATE (save, optional new image) */
+    
     public function update(Request $request, Product $product)
     {
         $data = $request->validate($this->rules(false));
@@ -95,7 +95,7 @@ class ProductController extends Controller
         return redirect()->route('admin.products.index')->with('status', 'Product updated successfully.');
     }
 
-    /** DELETE (also removes the image file) */
+    
     public function destroy(Product $product)
     {
         if ($product->image) {

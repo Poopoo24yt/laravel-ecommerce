@@ -1,7 +1,7 @@
 @extends('layouts.app')
 
 @section('content')
-{{-- HERO --}}
+
 <section class="hero wrap">
     <div class="hero__copy">
         <h1>{!! nl2br(e(config('store.hero.title'))) !!}</h1>
@@ -12,7 +12,7 @@
         </div>
     </div>
     <div class="hero__img">
-        {{-- Drop your own banner at public/images/hero.png (640 x 560) --}}
+        
         @if (file_exists(public_path('images/hero.png')))
             <img src="{{ asset('images/hero.png') }}" alt="">
         @else
@@ -21,7 +21,7 @@
     </div>
 </section>
 
-{{-- CATEGORIES --}}
+
 <section class="section wrap">
     <p class="eyebrow">{{ config('store.categories.eyebrow') }}</p>
     <h2>{{ config('store.categories.title') }}</h2>
@@ -43,7 +43,7 @@
     </div>
 </section>
 
-{{-- FEATURED --}}
+
 <section class="section section--pine wrap">
     <p class="eyebrow">{{ config('store.featured.eyebrow') }}</p>
     <div class="section__head">
@@ -59,7 +59,7 @@
     </div>
 </section>
 
-{{-- ABOUT --}}
+
 <section class="about wrap">
     <div>
         <p class="eyebrow">{{ config('store.about.eyebrow') }}</p>
@@ -76,7 +76,7 @@
     </div>
 </section>
 
-{{-- TRUST --}}
+
 <section class="trust wrap">
     <div class="perks">
         @foreach (config('store.perks') as $i => $perk)
@@ -93,7 +93,7 @@
     </div>
 </section>
 
-{{-- NEWSLETTER (visual only – no backend) --}}
+
 <section class="newsletter wrap">
     <div>
         <h3>{{ config('store.newsletter.title') }}</h3>

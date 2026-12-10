@@ -68,7 +68,7 @@
 <script>
 function preview(i){const f=i.files[0];if(!f)return;const p=document.getElementById('preview');p.src=URL.createObjectURL(f);p.style.display='block';document.getElementById('noimg').style.display='none';}
 
-// Paste an image (Ctrl+V) straight into the cover field
+
 document.addEventListener('paste', function (e) {
     const input = document.querySelector('input[name="image"]');
     if (!input || !e.clipboardData) return;
@@ -79,7 +79,7 @@ document.addEventListener('paste', function (e) {
             const file = new File([item.getAsFile()], 'pasted-cover.' + ext, { type: item.type });
             const dt   = new DataTransfer();
             dt.items.add(file);
-            input.files = dt.files;   // also satisfies the "required" check
+            input.files = dt.files;   
             preview(input);
             e.preventDefault();
             break;

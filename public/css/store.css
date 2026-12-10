@@ -1,4 +1,4 @@
-/* Design tokens (from the Figma file) */
+
 :root {
     --canvas: #0e1f1a;
     --pine: #173e35;
@@ -91,7 +91,7 @@ h3 {
     color: #e58b72;
 }
 
-/* Buttons */
+
 .btn {
     display: inline-flex;
     gap: 8px;
@@ -128,7 +128,7 @@ h3 {
     line-height: 18px;
 }
 
-/* Announcement + nav */
+
 .announce {
     background: var(--pine);
     text-align: center;
@@ -222,7 +222,7 @@ h3 {
     font-size: 14px;
 }
 
-/* Hero */
+
 .hero {
     background: var(--pine);
     display: flex;
@@ -256,7 +256,7 @@ h3 {
     object-fit: cover;
 }
 
-/* Sections */
+
 .section {
     display: flex;
     flex-direction: column;
@@ -285,7 +285,7 @@ h3 {
     gap: 40px 24px;
 }
 
-/* Category tiles */
+
 .tile {
     display: flex;
     flex-direction: column;
@@ -310,7 +310,7 @@ h3 {
     font-weight: 500;
 }
 
-/* Product card */
+
 .card {
     display: flex;
     flex-direction: column;
@@ -382,7 +382,7 @@ h3 {
     min-height: 100%;
 }
 
-/* About / trust / newsletter */
+
 .about {
     background: var(--pine);
     display: flex;
@@ -481,7 +481,7 @@ h3 {
     outline: 0;
 }
 
-/* Catalog */
+
 .catalog-intro {
     padding-top: 32px;
     padding-bottom: 24px;
@@ -628,7 +628,7 @@ h3 {
     font-size: 14px;
 }
 
-/* Product page */
+
 .crumbs {
     padding-top: 24px;
     padding-bottom: 24px;
@@ -759,7 +759,7 @@ h3 {
     color: var(--muted);
 }
 
-/* Cart */
+
 .cart {
     display: flex;
     gap: 48px;
@@ -818,7 +818,7 @@ h3 {
     font-size: 20px;
 }
 
-/* Admin */
+
 .admin-search {
     display: flex;
     gap: 8px;
@@ -911,7 +911,7 @@ h3 {
     padding-left: 20px;
 }
 
-/* Footer */
+
 .footer {
     background: var(--canvas);
     border-top: 1px solid var(--stone);
@@ -965,7 +965,7 @@ h3 {
     color: var(--muted);
 }
 
-/* Responsive */
+
 @media (max-width: 1100px) {
     .grid-4 {
         grid-template-columns: repeat(2, 1fr);

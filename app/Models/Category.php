@@ -15,7 +15,7 @@ class Category extends Model
         return $this->hasMany(Product::class);
     }
 
-    /** Newest product that has a cover image (used for the homepage category tiles). */
+    
     public function coverProduct(): HasOne
     {
         return $this->hasOne(Product::class)->whereNotNull('image')->latestOfMany();

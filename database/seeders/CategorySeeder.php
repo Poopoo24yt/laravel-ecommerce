@@ -9,7 +9,7 @@ class CategorySeeder extends Seeder
 {
     public function run(): void
     {
-        // Edit this list to match your own genres.
+        
         foreach ([
             'Fiction', 'Non-Fiction', 'Fantasy', 'Romance',
             'Mystery & Thriller', 'Science & Tech', 'Self-Help', "Children's",

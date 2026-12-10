@@ -19,7 +19,7 @@ class Product extends Model
         return $this->belongsTo(Category::class);
     }
 
-    /** Public URL of the uploaded cover (needs `php artisan storage:link`). */
+    
     public function getImageUrlAttribute(): ?string
     {
         return $this->image ? asset('storage/' . $this->image) : null;
